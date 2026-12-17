@@ -43,6 +43,7 @@
 
   <pre>IPv4 network standards reserve the entire address</pre>
   <p>
+    <!-- usato il mark -->
     <mark>block 127.0.0.0/8</mark> (&ge; 16 million addresses) for loopback purposes. That means any packet sent to any of those addresses is looped back. The address 127.0.0.1 is the standard address for IPv4 loopback traffic; the rest are not supported by all operating systems. However, they can be used to set up multiple server applications on the host, all listening on the same port number. The IPv6 standard assigns only a single address for loopback: ::1.
   </p>
 
@@ -58,6 +59,7 @@
   </p>
 
   <p>
+    <!-- usato il code -->
     <code>In addition to the mapping of localhost to the loopback addresses (127.0.0.1 and ::1)</code>, localhost may also be mapped to other IPv4 (loopback) addresses and it is also possible to assign other, or additional, names to any loopback address.<br>
     The mapping of localhost to addresses other than the designated loopback address range in the hosts file or in <em>DNS</em> is not guaranteed to have the desired effect, as applications may map the name internally.
   </p>
@@ -83,6 +85,7 @@
     An IPv4 or IPv6 address query for the name localhost must always resolve to the respective loopback address, which is specified in a separate standard.
   </div>
 
+  <!-- Lista ordinata (<ol>) -->
   <ol>
     <li><q>Applications may resolve the name to a loopback address themselves</q>, or pass it to the local name resolver mechanisms.</li>
     <li>When a name resolver receives an address <b>(A or AAAA)</b> query for localhost, it should return the appropriate loopback addresses, and negative responses for any other requested record types. Queries for localhost should not be sent to caching name servers.</li>
@@ -92,6 +95,7 @@
   </ol>
 
   <p>
+    <!-- usato il sup e accanto il sub -->
     The <sup>IPv4</sup> loopback addresses are reserved within the <sub>IPv4</sub> address space by the IETF
     <b>&quot;Special Use IPv4 Addresses&quot;</b> standard (RFC 5735). The reservation can be traced back to the November 1986 "Assigned Numbers" standard (RFC 990).
   </p>
@@ -103,6 +107,7 @@
   <h2>Packet processing</h2>
 
   <p>
+    <!-- usato lo span -->
     The processing of any packet sent to a loopback address, is implemented in the link layer of the
     <span style="color: green;">TCP &amp; IP</span> stack. Such packets are never passed to any network interface controller (NIC) or hardware device driver and must not appear outside of a computing system, or be routed by any router. This permits software testing and local services in the absence of any hardware network interfaces.
   </p>
@@ -119,6 +124,7 @@
 
   <h2>Special cases</h2>
 
+  <!-- Lista non ordinata (<ul>) -->
   <ul>
     <li>
       <b>MySQL database:</b> The releases of the <a href="https://mysql.com" target="_blank">MySQL</a> database differentiate between the use of the hostname localhost and the use of the addresses 127.0.0.1 and ::1. When using localhost as the destination in a client connector interface of an application, the MySQL application programming interface connects to the database using a Unix domain socket, while a TCP connection via the loopback interface requires the direct use of the explicit address.
@@ -133,6 +139,7 @@
   </div>
 
   <hr>
+  <!-- usato lo small -->
   <p><small>&copy; 2026 Pantiru - Contenuto tratto da Wikipedia (CC BY-SA 4.0)</small></p>
 </body>
 </html>
